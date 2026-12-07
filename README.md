@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/somayaataee/somayaataee/main/banner1.jpeg" width="800" />
+  <img src="https://raw.githubusercontent.com/somayaataee/somayaataee/main/banner1.png" width="800" />
 </p>
 
 <h1 align="center">Hi there! I'm Somaya Ataie 👩‍💻</h1>
